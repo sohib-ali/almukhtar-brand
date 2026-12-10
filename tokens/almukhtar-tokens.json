@@ -1,0 +1,71 @@
+{
+  "brand": {
+    "nameAr": "المختار",
+    "nameEn": "AL MUKHTAR",
+    "sector": "PC Hardware, Custom Builds & Workstations",
+    "currencies": ["LYD (د.ل)", "USD ($)"],
+    "version": "1.0.0"
+  },
+  "colors": {
+    "core": [
+      {
+        "id": "ink",
+        "nameAr": "أسود فحمي",
+        "nameEn": "Obsidian Charcoal",
+        "hex": "#0F0D0E",
+        "rgb": "15, 13, 14",
+        "cmyk": "72, 68, 65, 88",
+        "pantone": "Black 6 C",
+        "role": "الخلفيات الرئيسية الداكنة، النصوص الأساسية، الشعار على الفاتح"
+      },
+      {
+        "id": "crimson",
+        "nameAr": "عنابي",
+        "nameEn": "Signature Crimson",
+        "hex": "#B01E2B",
+        "rgb": "176, 30, 43",
+        "cmyk": "18, 97, 86, 9",
+        "pantone": "187 C",
+        "role": "الجوهرة، أزرار الشراء الأساسية، شارات التوفير (بحد أقصى 10% من الواجهة)"
+      },
+      {
+        "id": "ivory",
+        "nameAr": "عاجي",
+        "nameEn": "Warm Ivory",
+        "hex": "#E9E4DA",
+        "rgb": "233, 228, 218",
+        "cmyk": "7, 7, 13, 0",
+        "pantone": "Warm Gray 1 C",
+        "role": "الخلفيات الفاتحة، الشعار العكسي على الداكن والصور"
+      },
+      {
+        "id": "steel",
+        "nameAr": "فولاذي",
+        "nameEn": "Brushed Steel",
+        "hex": "#7C8088",
+        "rgb": "124, 128, 136",
+        "cmyk": "52, 43, 37, 8",
+        "pantone": "Cool Gray 8 C",
+        "role": "المواصفات التقنية الثانوية والخطوط الفاصلة (على الخلفيات الداكنة؛ يُستخدم #5B5F66 على الفاتحة لضمان تباين WCAG AA)"
+      }
+    ],
+    "storeFunctional": [
+      { "id": "instock", "nameAr": "متوفر / مؤكد", "hex": "#1F7A54" },
+      { "id": "lowstock", "nameAr": "كمية محدودة / تجميع عند الطلب", "hex": "#B86E14" },
+      { "id": "verified", "nameAr": "أصلي ومفحوص", "hex": "#2E5A88" },
+      { "id": "steelAA", "nameAr": "فولاذي عالي التباين (نصوص فاتحة)", "hex": "#5B5F66" }
+    ]
+  },
+  "typography": {
+    "display": { "family": "Reem Kufi", "weights": [500, 700], "usage": "الشعار، العناوين الكبرى، أسماء الفئات والتجميعات" },
+    "body": { "family": "IBM Plex Sans Arabic", "weights": [400, 600, 700], "usage": "مواصفات القطع، الأسعار بالدينار والدولار، النصوص والأزرار" },
+    "latin": { "family": "IBM Plex Sans", "weights": [600, 700], "usage": "النص اللاتيني AL MUKHTAR وأكواد الموديلات مثل RTX 5080 / DDR5" }
+  },
+  "rules": {
+    "clearSpace": "1x عرض الجوهرة من كل جهة كحد أدنى",
+    "minMarkSizePx": 16,
+    "minHorizontalLockupPx": 32,
+    "minVerticalLockupPx": 48,
+    "minPrintWidthMm": 18
+  }
+}

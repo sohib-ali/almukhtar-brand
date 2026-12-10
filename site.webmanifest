@@ -1,0 +1,21 @@
+{
+  "name": "المختار للحواسيب والتجميعات — AL MUKHTAR",
+  "short_name": "المختار",
+  "description": "نظام الهوية البصرية وأصول متجر المختار للحواسيب وتجميعات الأداء العالي",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0F0D0E",
+  "theme_color": "#0F0D0E",
+  "icons": [
+    {
+      "src": "./assets/web/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./assets/web/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

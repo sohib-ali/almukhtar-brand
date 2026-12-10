@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" width="160" height="160">
+  <rect width="160" height="160" fill="#0F0D0E"/>
+  <g fill="none" stroke="#241F21" stroke-width="1.2">
+    <polygon points="80,8 152,80 80,152 8,80"/>
+    <polygon points="80,32 128,80 80,128 32,80"/>
+    <path d="M0 0 L32 32 M160 0 L128 32 M0 160 L32 128 M160 160 L128 128"/>
+    <path d="M80 0 V32 M80 128 V160 M0 80 H32 M128 80 H160"/>
+  </g>
+  <polygon points="80,68 90,80 80,92 70,80" fill="#B01E2B" opacity="0.85"/>
+  <polygon points="0,0 6,0 0,6" fill="#B01E2B" opacity="0.45"/>
+  <polygon points="160,0 154,0 160,6" fill="#B01E2B" opacity="0.45"/>
+  <polygon points="0,160 6,160 0,154" fill="#B01E2B" opacity="0.45"/>
+  <polygon points="160,160 154,160 160,154" fill="#B01E2B" opacity="0.45"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#E9E4DA" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter" role="img" aria-label="Express Delivery">
+      <polygon points="2,6 15,6 15,16 2,16"/>
+      <polygon points="15,9 19,9 22,12 22,16 15,16"/>
+      <polygon points="7,17.5 8.5,16 10,17.5 8.5,19" stroke="#B01E2B"/>
+      <polygon points="17.5,17.5 19,16 20.5,17.5 19,19" stroke="#B01E2B"/>
+      <path d="M1 10 H4 M1 13 H3" stroke="#B01E2B"/>
+</svg>

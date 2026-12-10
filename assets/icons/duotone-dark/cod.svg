@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#0F0D0E" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter" role="img" aria-label="Cash on Delivery">
+      <polygon points="3,6 21,6 21,16 3,16"/>
+      <polygon points="12,9 14.5,11 12,13 9.5,11" stroke="#B01E2B"/>
+      <path d="M6 9 V13 M18 9 V13 M7 19 H17"/>
+</svg>

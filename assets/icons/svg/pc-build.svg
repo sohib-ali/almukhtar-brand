@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter" role="img" aria-label="Custom PC Tower">
+      <polygon points="6,3 18,3 19,4 19,20 18,21 6,21 5,20 5,4"/>
+      <path d="M9 7 H15"/>
+      <path d="M9 10 H15"/>
+      <polygon points="12,13 14.5,15.5 12,18 9.5,15.5" stroke="currentColor"/>
+      <path d="M7 21 V22.5 M17 21 V22.5"/>
+</svg>

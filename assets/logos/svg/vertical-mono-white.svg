@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 352" width="420" height="352" role="img" aria-label="المختار AL MUKHTAR">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Reem+Kufi:wght@700&amp;family=IBM+Plex+Sans:wght@600;700&amp;display=swap');
+  </style>
+  <g transform="translate(125, 22) scale(0.85)">
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M16 36 L84 57 V150 L16 108 Z M30 57 V101 L70 126 V69 Z"/>
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M184 36 L116 57 V150 L184 108 Z M170 57 V101 L130 126 V69 Z"/>
+  <path fill="#FFFFFF" d="M100 38 L108 66 L100 186 L92 66 Z"/>
+  <path fill="#FFFFFF" d="M100 4 L112 17 L100 30 L88 17 Z"/>
+  </g>
+  <text x="210" y="264" text-anchor="middle" fill="#FFFFFF" font-family="'Reem Kufi', sans-serif" font-weight="700" font-size="68">المختار</text>
+  <text x="153" y="310" text-anchor="end" fill="#FFFFFF" font-family="'IBM Plex Sans', sans-serif" font-weight="600" font-size="15" letter-spacing="5">AL</text>
+  <rect x="163" y="303" width="16" height="3.2" fill="#FFFFFF"/>
+  <text x="190" y="310" text-anchor="start" fill="#FFFFFF" font-family="'IBM Plex Sans', sans-serif" font-weight="600" font-size="15" letter-spacing="5">MUKHTAR</text>
+</svg>

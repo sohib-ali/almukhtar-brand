@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#E9E4DA" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter" role="img" aria-label="Shopping Bag">
+      <polygon points="5,8 19,8 20.5,21 3.5,21"/>
+      <path d="M9 8 V5.5 L10.5 4 H13.5 L15 5.5 V8"/>
+      <polygon points="12,11.5 14,14 12,16.5 10,14" stroke="#B01E2B"/>
+</svg>

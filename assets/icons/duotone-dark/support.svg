@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#0F0D0E" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter" role="img" aria-label="Hardware Support">
+      <path d="M4 13 V10 L7 5 H17 L20 10 V13"/>
+      <polygon points="4,12 7,12 7,17 4,17"/>
+      <polygon points="17,12 20,12 20,17 17,17"/>
+      <path d="M17 17 L14 20 H11" stroke="#B01E2B"/>
+</svg>

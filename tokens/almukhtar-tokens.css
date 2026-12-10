@@ -1,0 +1,57 @@
+/* ==========================================================================
+   AL MUKHTAR (المختار) — Corporate & E-Commerce Design Tokens v1.0
+   PC Hardware, Custom Builds & Gaming Workstations Store
+   ========================================================================== */
+
+:root {
+  /* Core Brand Palette */
+  --mk-ink: #0F0D0E;          /* Obsidian Charcoal — Primary Dark Surface / Main Ink */
+  --mk-crimson: #B01E2B;      /* Crimson Ruby — Gem & Signature Accent (<=10% UI ratio) */
+  --mk-crimson-hover: #C92635;/* Interactive Hover State for Primary CTAs */
+  --mk-crimson-deep: #8C1520; /* Pressed / High-Contrast Border State */
+  --mk-ivory: #E9E4DA;        /* Warm Ivory — Light Canvas / Reverse Foreground */
+  --mk-ivory-pure: #F4F0E8;   /* Elevated Card Surface (Light Mode) */
+  --mk-steel: #7C8088;        /* Brushed Steel — Secondary Metadata on Dark Surfaces */
+  --mk-steel-aa: #5B5F66;     /* WCAG AA Compliant Steel for Small Text on Ivory (~5.1:1) */
+
+  /* Surface & Border Hierarchy (Light Default) */
+  --mk-bg: #EFEBE3;
+  --mk-surface: #F7F4EE;
+  --mk-surface-alt: #E5DFD4;
+  --mk-text: #161314;
+  --mk-text-muted: #5B5F66;
+  --mk-border: #D5CEC2;
+
+  /* E-Commerce Functional Tokens (Harmonized with Brand Palette) */
+  --mk-status-instock: #1F7A54;   /* In Stock / Order Confirmed */
+  --mk-status-lowstock: #B86E14;  /* Limited Units / Pre-Order */
+  --mk-status-out: #B01E2B;       /* Sold Out / Critical Alert */
+  --mk-status-verified: #2E5A88;  /* Genuine Warranty / Spec Verified */
+
+  /* Typography */
+  --mk-font-display: "Reem Kufi", system-ui, sans-serif;
+  --mk-font-sans: "IBM Plex Sans Arabic", "IBM Plex Sans", system-ui, sans-serif;
+  --mk-font-latin: "IBM Plex Sans", system-ui, sans-serif;
+  --mk-font-mono: ui-monospace, "Cascadia Code", Consolas, monospace;
+
+  /* Geometric Sharp Corners (Derived from Shield & Gem Facets) */
+  --mk-radius-none: 0px;
+  --mk-radius-xs: 2px;
+  --mk-radius-sm: 4px;
+  --mk-radius-md: 6px;
+  --mk-radius-lg: 10px;
+  --mk-radius-icon: 22%;
+
+  /* Elevation */
+  --mk-shadow-card: 0 1px 2px rgba(15, 13, 14, 0.06), 0 8px 24px rgba(15, 13, 14, 0.06);
+  --mk-shadow-dark: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme="dark"] {
+  --mk-bg: #121011;
+  --mk-surface: #1A1718;
+  --mk-surface-alt: #242022;
+  --mk-text: #EDE8DF;
+  --mk-text-muted: #9B9E9F;
+  --mk-border: #2D282A;
+}

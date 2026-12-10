@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="#E9E4DA" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter" role="img" aria-label="Gaming Display">
+      <polygon points="3,4 21,4 21,16 3,16"/>
+      <path d="M12 16 V20 M8 20 H16"/>
+      <path d="M6.5 12 L10.5 8 L13.5 11 L17.5 7" stroke="#B01E2B"/>
+</svg>

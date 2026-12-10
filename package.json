@@ -1,0 +1,28 @@
+{
+  "name": "almukhtar-brand-system",
+  "version": "1.0.0",
+  "description": "Official Corporate Brand Identity System, E-Commerce PC Store UI Icons & Digital Asset Portal for AL MUKHTAR (المختار للحواسيب والتجميعات).",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/generate-assets.mjs",
+    "preview": "npx --yes serve .",
+    "publish:github": "node scripts/publish-github.mjs"
+  },
+  "keywords": [
+    "brand-identity",
+    "design-system",
+    "arabic-typography",
+    "pc-store",
+    "gaming-hardware",
+    "svg-icons",
+    "rtl",
+    "almukhtar"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "adm-zip": "^0.5.16",
+    "isomorphic-git": "^1.45.7"
+  }
+}
