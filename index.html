@@ -35,8 +35,8 @@
       <span>هوية المختار</span>
     </div>
     <div class="mobile-bar-actions">
-      <button type="button" class="btn btn-ghost-dark btn-sm" data-toggle-theme>الوضع الداكن ☾</button>
-      <a href="./downloads/almukhtar-brand-kit-full.zip" download class="btn btn-primary btn-sm">تحميل ZIP</a>
+      <button type="button" class="btn btn-ghost-dark btn-sm" data-toggle-theme>الوضع الداكن</button>
+      <a href="./downloads/almukhtar-brand-kit-full.zip" download class="btn btn-primary btn-sm">الحزمة ZIP</a>
     </div>
   </header>
 
@@ -408,15 +408,15 @@
 
           <div class="card-box">
             <div class="logo-meta-title" style="margin-bottom:10px">ألوان حالات المخزون والطلبات في المتجر (Store Semantic Tokens)</div>
-            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px">
+            <div class="semantic-grid">
               <button type="button" class="copy-chip" data-copy-val="#1F7A54" style="border-inline-start:4px solid #1F7A54">
-                <span>متوفر</span><b>#1F7A54</b>
+                <span>متوفر</span><b dir="ltr">#1F7A54</b>
               </button>
               <button type="button" class="copy-chip" data-copy-val="#B86E14" style="border-inline-start:4px solid #B86E14">
-                <span>تجميع بالطلب</span><b>#B86E14</b>
+                <span>تجميع بالطلب</span><b dir="ltr">#B86E14</b>
               </button>
               <button type="button" class="copy-chip" data-copy-val="#2E5A88" style="border-inline-start:4px solid #2E5A88">
-                <span>مفحوص</span><b>#2E5A88</b>
+                <span>مفحوص</span><b dir="ltr">#2E5A88</b>
               </button>
             </div>
           </div>
@@ -463,8 +463,9 @@
           </div>
         </div>
 
-        <div class="card-box" style="margin-top:16px;overflow-x:auto">
-          <table class="type-table">
+        <div class="card-box" style="margin-top:16px">
+          <div class="table-scroll">
+            <table class="type-table">
             <thead>
               <tr>
                 <th>العنصر في المتجر</th>
@@ -502,7 +503,8 @@
                 </td>
               </tr>
             </tbody>
-          </table>
+            </table>
+          </div>
         </div>
       </section>
 
@@ -620,7 +622,7 @@
 
           <div class="rule-card">
             <div class="rule-visual" style="background:#E9E4DA">
-              <img src="./assets/logos/svg/mark-light.svg" width="124" height="64" style="transform:scaleX(1.35)" alt="خاطئ">
+              <img src="./assets/logos/svg/mark-light.svg" alt="خاطئ" style="width:128px;height:62px;object-fit:fill">
             </div>
             <div style="padding:14px">
               <span class="rule-tag tag-dont">✕ ممنوع</span>
